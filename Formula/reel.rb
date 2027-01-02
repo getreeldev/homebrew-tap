@@ -2,27 +2,27 @@ class Reel < Formula
   desc "Kubernetes container compliance — SBOMs, crypto inventories, vulnerability scans, malware detection"
   homepage "https://getreel.dev"
   license :cannot_represent
-  version "1.13.2"
+  version "1.13.3"
 
   on_macos do
     on_intel do
       url "https://github.com/getreeldev/reel-cli/releases/download/v#{version}/reel_darwin_amd64.tar.gz"
-      sha256 "dfa1e24bf5be3b89c341a628fdfde417b8fa9b6871764c2e390d4fbc368992a5"
+      sha256 "990b11e17b927f97b31cc3e6b636af5ae2398062bb68ce0dc87eee53faf449ff"
     end
     on_arm do
       url "https://github.com/getreeldev/reel-cli/releases/download/v#{version}/reel_darwin_arm64.tar.gz"
-      sha256 "9febd48f95bd34e4d7a54a6913d258cc2663324dc119752b203fe8f0b58cd5f4"
+      sha256 "ec4ea412a2172854fa7a488e05be5c84ec0cb2a9736d9fba01ffa66996b636b0"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/getreeldev/reel-cli/releases/download/v#{version}/reel_linux_amd64.tar.gz"
-      sha256 "71b447ddbaa53b591429267b1318bf6bca4990607210be7f23695c1600577c46"
+      sha256 "4994ff46b3bfb4c5451dfb0b5e6363580d6efe2ad1e9f5169107b4516e4fee30"
     end
     on_arm do
       url "https://github.com/getreeldev/reel-cli/releases/download/v#{version}/reel_linux_arm64.tar.gz"
-      sha256 "b5e4b46a99ddeafa81445fd3a7d3b3e058fdae017b125ecb9080bf4b25d177ec"
+      sha256 "87e298b2a15de3ec049a6b0155123b89ec148b46c24c727e8030dd553e94610e"
     end
   end
 
